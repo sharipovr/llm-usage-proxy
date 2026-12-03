@@ -1,4 +1,9 @@
 # LLM Usage Proxy
+
+[![CI](https://github.com/sharipovr/llm-usage-proxy/actions/workflows/ci.yml/badge.svg)](https://github.com/sharipovr/llm-usage-proxy/actions/workflows/ci.yml)
+
+**Status:** steps 1 and 2 of 10 are done (chi server, configuration and request logging). Proxying, Postgres usage tracking and Prometheus metrics come in later steps.
+
 Build LLM usage proxy to track large language model requests.
 
 - This will be 10 series of exercises. Each exercise will build upon the previous one to create a fully functional LLM usage proxy.
